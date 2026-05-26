@@ -1,11 +1,11 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { CalendarComponent }  from './components/calendar/calendar';
-import { FlowGridComponent }  from './components/flow-grid/flow-grid';
+import { CalendarComponent }  from '../calendar/calendar';
+import { FlowGridComponent }  from '../flow-grid/flow-grid';
 
-import { DashboardComponent } from './components/dashboard/dashboard';
-import { CycleService }       from './services/cycle';
-import { DayEntry, CycleResults, HOURS_OPTS } from './models/cycle';
+import { DashboardComponent } from '../dashboard/dashboard';
+import { CycleService }       from '../../services/cycle';
+import { DayEntry, CycleResults, HOURS_OPTS } from '../../models/cycle';
 
 @Component({
   selector: 'app-root',
